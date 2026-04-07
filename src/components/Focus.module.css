@@ -1,0 +1,83 @@
+.grid {
+  display: grid;
+  grid-template-columns: 1.25fr 0.75fr;
+  gap: var(--space-6);
+}
+
+.specialties {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: var(--space-4);
+}
+
+.card {
+  padding: var(--space-5);
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: var(--space-4);
+  align-items: start;
+}
+
+.icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: rgba(37, 99, 235, 0.08);
+  color: var(--color-primary-strong);
+  display: grid;
+  place-items: center;
+  font-size: 1.6rem;
+}
+
+.card h3 {
+  margin: 0 0 var(--space-2);
+  font-size: var(--text-xl);
+}
+
+.card p {
+  margin: 0;
+  color: var(--color-muted);
+}
+
+.highlights {
+  padding: var(--space-5);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-line);
+  background: linear-gradient(160deg, rgba(37, 99, 235, 0.06), #ffffff);
+  box-shadow: var(--shadow-soft);
+}
+
+.highlights h3 {
+  margin: 0 0 var(--space-4);
+}
+
+.highlights ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--space-3);
+}
+
+.highlights li {
+  padding: var(--space-4);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-md);
+}
+
+.highlights h4 {
+  margin: var(--space-2) 0;
+}
+
+.meta {
+  margin: 0;
+  color: var(--color-primary-strong);
+  font-weight: 800;
+  letter-spacing: 0.01em;
+}
+
+@media (max-width: 1200px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

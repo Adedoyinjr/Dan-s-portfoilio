@@ -1,0 +1,40 @@
+.strip {
+  padding-top: var(--space-10);
+  padding-bottom: var(--space-10);
+}
+
+.grid {
+  display: grid;
+  gap: var(--space-4);
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+
+.card {
+  margin: 0;
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-line);
+  box-shadow: var(--shadow-soft);
+  background: var(--color-surface);
+}
+
+.card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+}
+
+.card figcaption {
+  margin: 0;
+  padding: var(--space-3) var(--space-4);
+  font-weight: 600;
+  color: var(--color-muted);
+}
+
+@media (max-width: 640px) {
+  .card img {
+    height: 180px;
+  }
+}
